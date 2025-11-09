@@ -36,7 +36,7 @@ def get_faq_answer(question: str) -> str | None:
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user_text = update.message.text.strip().lower()
 
-    friendly_greetings = ["привіт", "як справи", "хелло", "hello", "йо", "hi"]
+    friendly_greetings = ["привіт", "як справи", "хей", "hello", "hi"]
     if any(greet in user_text for greet in friendly_greetings):
         answer = (
             "Привіт! 😊 Усе чудово, дякую, що написали. "
@@ -63,7 +63,6 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    """Команда /start — показує короткий список прикладів питань."""
     faq_questions = [item["question"] for item in faq_data][:5]
     questions_text = "\n".join(f"- {q}" for q in faq_questions)
 
