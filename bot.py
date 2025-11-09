@@ -5,7 +5,6 @@ from telegram.ext import ApplicationBuilder, MessageHandler, CommandHandler, fil
 from dotenv import load_dotenv
 import json
 
-# Завантаження токену з .env
 load_dotenv()
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 if not TELEGRAM_TOKEN:
@@ -13,7 +12,6 @@ if not TELEGRAM_TOKEN:
 
 logging.basicConfig(level=logging.INFO)
 
-# Завантаження FAQ та посилань Azure
 with open("faq.json", "r", encoding="utf-8") as f:
     faq_data = json.load(f)
 
@@ -38,7 +36,6 @@ def get_faq_answer(question: str) -> str | None:
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user_text = update.message.text.strip().lower()
 
-    # Сценарій 4: дружній неформальний тон
     friendly_greetings = ["привіт", "як справи", "хелло", "hello", "йо", "hi"]
     if any(greet in user_text for greet in friendly_greetings):
         answer = (
@@ -51,12 +48,10 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.message.reply_text(answer)
         return
 
-    # FAQ-пошук
     answer = get_faq_answer(user_text)
     if answer:
         await update.message.reply_text(answer)
     else:
-        # Якщо питання не знайдено
         not_found_text = (
             "Вибачте, я не знайшов точної відповіді на ваше питання. "
             "Але нижче є офіційні матеріали Microsoft Azure, де ви можете знайти потрібну інформацію 👇"
