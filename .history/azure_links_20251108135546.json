@@ -1,0 +1,20 @@
+[
+    {"title": "Azure Documentation", "url": "https://learn.microsoft.com/en-us/azure/"},
+    {"title": "Azure Portal Guide", "url": "https://learn.microsoft.com/en-us/azure/azure-portal/"},
+    {"title": "Azure Developer Center", "url": "https://learn.microsoft.com/en-us/azure/developer/"},
+    {"title": "Azure Training – Microsoft Learn", "url": "https://learn.microsoft.com/en-us/training/azure/"},
+    {"title": "Azure REST API Reference", "url": "https://learn.microsoft.com/en-us/rest/api/azure/"},
+    {"title": "Azure AI Services Overview", "url": "https://learn.microsoft.com/en-us/azure/ai-services/"},
+    {"title": "Azure OpenAI Service", "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/overview"},
+    {"title": "Azure OpenAI On Your Data", "url": "https://learn.microsoft.com/en-us/microsoft-cloud/dev/tutorials/openai-acs-msgraph/05-openai-on-your-data"},
+    {"title": "Azure Bot Service Documentation", "url": "https://learn.microsoft.com/en-us/azure/bot-service/?view=azure-bot-service-4.0"},
+    {"title": "Azure Architecture Center", "url": "https://learn.microsoft.com/en-us/azure/architecture/"},
+    {"title": "Best Practices for Cloud Apps", "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/index-best-practices"},
+    {"title": "Microsoft Q&A – Azure", "url": "https://learn.microsoft.com/en-us/answers/tags/133/azure"},
+    {"title": "Azure Cognitive Services Docs", "url": "https://learn.microsoft.com/en-us/azure/cognitive-services/"},
+    {"title": "Azure Machine Learning Documentation", "url": "https://learn.microsoft.com/en-us/azure/machine-learning/"},
+    {"title": "Responsible AI in Azure", "url": "https://learn.microsoft.com/en-us/azure/ai/responsible-ai/"},
+    {"title": "Azure Data Factory Documentation", "url": "https://learn.microsoft.com/en-us/azure/data-factory/"},
+    {"title": "Azure Key Vault Documentation", "url": "https://learn.microsoft.com/en-us/azure/key-vault/"},
+    {"title": "Azure Monitor Documentation", "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/"}
+]
