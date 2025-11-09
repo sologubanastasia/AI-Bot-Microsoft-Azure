@@ -5,8 +5,8 @@
 
 ## Інструкція для запуску
 
-1. Клонувати репозиторій:
-## bash
+ Клонувати репозиторій:
+## Bash
 1) git clone https://github.com/sologubanastasia/AI-Bot-Microsoft-Azure.git
 2) cd AI-Bot-Microsoft-Azure
 3) venv\Scripts\Activate.ps1    
